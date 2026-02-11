@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables (but keep .env.example if it exists)
+.env
+
+# Documentation
+docs/_build/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.cov/
+test/
+tests/
+
+# Distribution / packaging
+.landscape.yaml
+.pyre/
+.mypy_cache/
+
+# Local configuration
+.settings/
+config/
+
+# Coverage
+.coverage*
+coverage.xml
