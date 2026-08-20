@@ -7,6 +7,6 @@ requires-python = ">=3.13"
 dependencies = [
     "aiohttp>=3.13.3",
     "httpx>=0.28.1",
-    "mcp[cli]>=1.25.0",
+    "mcp[cli]>=1.29.0,<2.0",
     "requests>=2.32.5",
 ]
