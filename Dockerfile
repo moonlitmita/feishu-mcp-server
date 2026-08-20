@@ -24,4 +24,4 @@ USER app
 EXPOSE 3000
 
 # Run the server with streamable HTTP transport for better compatibility with K8s
-CMD ["python", "-m", "feishu_mcp_fixed", "streamable_http", "3000"]
+CMD ["python", "-m", "feishu_mcp_server", "streamable_http", "3000"]
